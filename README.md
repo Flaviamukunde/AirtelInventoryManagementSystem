@@ -56,21 +56,5 @@ Login with:
 
 ---
 
-📸 Screenshots
-# Login Page
-![Dashboard](screenshots/login.png)
-
-# Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-# Assets Management
-![Dashboard](screenshots/asset.png)
-
-# Employees Management
-![Dashboard](screenshots/employee.png)
-
-# Audit Logs
-![Dashboard](screenshots/audit.png)
-
 👨‍💻 Contributors
 Muhirwa Bertin & Mukundente Flavia – Developer & Designer
